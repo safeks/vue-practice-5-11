@@ -1,0 +1,24 @@
+{
+  "name": "session-08",
+  "version": "1.0.0",
+  "description": "Занятие 8: работа с REST API (Axios + JSON Server + Pinia)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "quasar dev",
+    "build": "quasar build",
+    "api": "json-server --watch db.json --port 3000"
+  },
+  "dependencies": {
+    "@quasar/extras": "^1.17.0",
+    "axios": "^1.7.0",
+    "pinia": "^3.0.0",
+    "quasar": "^2.18.0",
+    "vue": "^3.5.0",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@quasar/app-vite": "^2.6.2",
+    "json-server": "0.17.4"
+  }
+}
