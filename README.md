@@ -2,7 +2,8 @@
 
 В репозитории собраны выполненные задания по каждому занятию курса в отдельных папках Quasar-проектов (`Vue 3` + `<script setup>` + `Quasar v2` + `@quasar/app-vite`).
 
-**Опубликованная версия итогового проекта (`session-11`) на GitHub Pages:** https://safeks.github.io/vue-practice-5-11/
+**Опубликованная версия итогового проекта (`session-11`) на GitHub Pages:** https://safeks.github.io/vue-practice-5-11/  
+*(подключён учебный API `https://my-json-server.typicode.com/safeks/vue-practice-5-11`, вход: `teacher` / `12345`)*
 
 ## Структура репозитория
 
