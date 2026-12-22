@@ -1,0 +1,4 @@
+/* Глобальные стили приложения */
+body.body--dark .q-table__container {
+  border-color: rgba(255, 255, 255, 0.14);
+}
