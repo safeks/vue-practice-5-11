@@ -69,7 +69,7 @@ async function onSubmit() {
           Учебный вход: логин <code>teacher</code>, пароль <code>12345</code>
         </div>
         <div class="text-caption q-mt-xs">
-          API: <code>{{ API_URL }}</code>
+          API: <code>{{ API_URL === 'demo' ? 'Демо-режим (GitHub Pages)' : API_URL }}</code>
         </div>
       </q-card-section>
 

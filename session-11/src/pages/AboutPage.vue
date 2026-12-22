@@ -11,7 +11,8 @@ import { API_URL } from '../constants'
           Итоговое SPA-приложение курса Vue 3 + Quasar Framework + Vue Router + Pinia + Axios.
         </p>
         <div>
-          <strong>Текущий адрес API:</strong> <code>{{ API_URL }}</code>
+          <strong>Текущий режим API:</strong>
+          <code>{{ API_URL === 'demo' ? 'Демо-адаптер Axios (GitHub Pages)' : API_URL }}</code>
         </div>
         <div>
           <strong>Режим маршрутизации:</strong> <code>createWebHashHistory</code> (совместим с
