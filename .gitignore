@@ -1,0 +1,25 @@
+# Lectures (local course materials)
+лекции/
+
+# Dependencies
+node_modules/
+
+# Quasar / Vite build artifacts
+.quasar/
+dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.local
+.env.local
+.env.*.local
