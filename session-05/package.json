@@ -1,0 +1,20 @@
+{
+  "name": "session-05",
+  "version": "1.0.0",
+  "description": "Занятие 5: таблицы, диалоги и уведомления в Quasar",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "quasar dev",
+    "build": "quasar build"
+  },
+  "dependencies": {
+    "@quasar/extras": "^1.17.0",
+    "quasar": "^2.18.0",
+    "vue": "^3.5.0",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@quasar/app-vite": "^2.6.2"
+  }
+}
